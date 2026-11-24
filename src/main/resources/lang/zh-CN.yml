@@ -298,8 +298,8 @@ msg.townyperms.installation.complete: "根据推荐的SiegeWar设置调整Towny�
 msg.townyconfig.installation.complete: "根据推荐的SiegeWar设置调整Towny配置文件。"
 msg.installation.complete: "安装完毕。"
 #Added in 0.41
-msg_war_siege_peaceful_player_warned_for_being_in_siegezone: '&c作为一个和平城镇的居民，你不能轻易穿过围攻区。为避免战争病，请立即离开围攻区。'
-msg_war_siege_peaceful_player_punished_for_being_in_siegezone: '&c作为一个和平城镇的居民，你不能轻易穿过围攻区。为消除战争病，请立即离开围攻区。'
+msg_war_siege_peaceful_player_warned_for_being_in_siegezone: '&c作为一个和平城镇的居民，你无法轻易穿过围攻区。为避免战争病，请立即离开围攻区。'
+msg_war_siege_peaceful_player_punished_for_being_in_siegezone: '&c作为一个和平城镇的居民，你无法轻易穿过围攻区。为消除战争病，请立即离开围攻区。'
 #Added in 0.43
 msg_err_siege_war_cannot_destroy_siege_camp_banner: "&c围攻准备正在进行中，你不能摧毁围攻旗帜或旗帜所附着的方块。"
 msg_err_cannot_alter_blocks_near_siege_banner: '你不能在围攻旗帜附近放置/摧毁方块。'
