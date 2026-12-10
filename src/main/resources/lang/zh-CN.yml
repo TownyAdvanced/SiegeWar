@@ -410,7 +410,7 @@ msg_conquest_siege_timed_attacker_win: '&bCONQUEST SIEGE at %s > 属于%s的进�
 msg_conquest_siege_timed_defender_win: '&bCONQUEST SIEGE at %s > 属于%s的防守部队击溃了属于%s的进攻部队并取得了%s胜利！'
 msg_revolt_siege_timed_attacker_win: '&bREVOLT SIEGE at %s > 曾占领该城镇的，属于%s的进攻部队击败了起义部队并取得了%s胜利！'
 msg_revolt_siege_timed_defender_win: '&bREVOLT SIEGE at %s > 起义胜利！进攻的起义部队成功地击退%s的进攻部队并取得了%s胜利！'
-msg_crushing: '全胜'
+msg_crushing: '完全'
 msg_decisive: '绝对'
 msg_close: '相对'
 #Abandoning Attacks
@@ -537,7 +537,7 @@ msg_err_abandoning_attack_disabled_in_the_config: "&c在SiegeWar配置文件中�
 msg_err_town_surrender_disabled_in_the_config: "&c在SiegeWar配置文件中，城镇投降已被禁用。"
 msg_err_invading_disabled_in_the_config: "&c在SiegeWar配置文件中，入侵城镇已被禁用。"
 msg_err_action_disable_missing_node: '&c你没有足够的权限进行该操作: %s'
-msg_err_your_nation_is_not_the_attacking_nation_cannot_invade: "你的国家不是攻击方，你不能入侵这个城镇。"
+msg_err_your_nation_is_not_the_attacking_nation_cannot_invade: "你的国家不是进攻方，你不能入侵这个城镇。"
 msg_err_you_arent_able_to_abandon_or_surrender_this_siege: "你无权在这场围攻中放弃或投降。"
 msg_err_cannot_change_capital_because_peaceful: "&c你不能更改国家首都，因为新首都处于和平状态。"
 msg_err_your_town_cannot_be_peaceful_while_a_capital_city: "&c你的城镇不能被设置为和平状态，因为国家首都不能处于状态和平。"
