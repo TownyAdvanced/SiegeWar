@@ -40,8 +40,8 @@ msg_town_destroyed_by_nation_tax_multiple: '&b以下城镇因无力上缴国税�
 #Recruiting
 msg_err_siege_besieged_town_cannot_recruit: "&c被围攻的城镇不能招募新的居民。"
 #Claiming/Unclaiming
-msg_err_siege_claim_too_near_siege_zone: "&c区块过于接近围攻区。"
-msg_err_siege_besieged_town_cannot_claim: "被围攻的城镇不能宣称新的地块。"
+msg_err_siege_claim_too_near_siege_zone: "&c此区块过于接近围攻区。"
+msg_err_siege_besieged_town_cannot_claim: "&c被围攻的城镇不能声明新的土地。"
 msg_err_siege_besieged_town_cannot_unclaim: "&c被围攻的城镇(或最近在围攻中被击败的城镇)不能放弃土地。"
 msg_err_war_common_occupied_town_cannot_unclaim: "被占领城镇不能放弃土地。"
 #Revolt
@@ -180,7 +180,7 @@ siege_type_revolt: '起义'
 siege_type_suppression: '镇压'
 #Dynmap
 dynmap_siege_title: 'Siege: %s vs %s'
-dynmap_siege_type: '类型:%s'
+dynmap_siege_type: '类型: %s'
 dynmap_siege_town: '城镇: %s'
 dynmap_siege_balance: '围攻分数: %d'
 dynmap_siege_war_chest: '战争奖励箱: %s'
