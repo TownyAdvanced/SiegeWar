@@ -40,8 +40,8 @@ msg_town_destroyed_by_nation_tax_multiple: '&b以下城镇因无力上缴国税�
 #Recruiting
 msg_err_siege_besieged_town_cannot_recruit: "&c被围攻的城镇不能招募新的居民。"
 #Claiming/Unclaiming
-msg_err_siege_claim_too_near_siege_zone: "&c区块过于接近围攻区。"
-msg_err_siege_besieged_town_cannot_claim: "被围攻的城镇不能宣称新的地块。"
+msg_err_siege_claim_too_near_siege_zone: "&c此区块过于接近围攻区。"
+msg_err_siege_besieged_town_cannot_claim: "&c被围攻的城镇不能声明新的土地。"
 msg_err_siege_besieged_town_cannot_unclaim: "&c被围攻的城镇(或最近在围攻中被击败的城镇)不能放弃土地。"
 msg_err_war_common_occupied_town_cannot_unclaim: "被占领城镇不能放弃土地。"
 #Revolt
@@ -180,7 +180,7 @@ siege_type_revolt: '起义'
 siege_type_suppression: '镇压'
 #Dynmap
 dynmap_siege_title: 'Siege: %s vs %s'
-dynmap_siege_type: '类型:%s'
+dynmap_siege_type: '类型: %s'
 dynmap_siege_town: '城镇: %s'
 dynmap_siege_balance: '围攻分数: %d'
 dynmap_siege_war_chest: '战争奖励箱: %s'
@@ -294,12 +294,12 @@ msg.battle.session.cleanup.complete: "战斗回合清理完成。%d场战斗已�
 msg_err_cannot_start_sieges_today: "&c你的服务器限制了可发动围攻的每周天数。当前无法发动围攻。"
 #Added in 0.36
 msg_err_nation_neutrality_not_supported: '&cSiegewar不支持国家中立。'
-msg.townyperms.installation.complete: "根据推荐的Siege War设置调整Towny权限文件。"
-msg.townyconfig.installation.complete: "根据推荐的Siege War设置调整Towny配置文件。"
+msg.townyperms.installation.complete: "根据推荐的SiegeWar设置调整Towny权限文件。"
+msg.townyconfig.installation.complete: "根据推荐的SiegeWar设置调整Towny配置文件。"
 msg.installation.complete: "安装完毕。"
 #Added in 0.41
-msg_war_siege_peaceful_player_warned_for_being_in_siegezone: '&c作为一个和平城镇的居民，你不能轻易穿过围攻区。为避免战争病，请立即离开围攻区。'
-msg_war_siege_peaceful_player_punished_for_being_in_siegezone: '&c作为一个和平城镇的居民，你不能轻易穿过围攻区。为消除战争病，请立即离开围攻区。'
+msg_war_siege_peaceful_player_warned_for_being_in_siegezone: '&c作为一个和平城镇的居民，你无法轻易穿过围攻区。为避免战争病，请立即离开围攻区。'
+msg_war_siege_peaceful_player_punished_for_being_in_siegezone: '&c作为一个和平城镇的居民，你无法轻易穿过围攻区。为消除战争病，请立即离开围攻区。'
 #Added in 0.43
 msg_err_siege_war_cannot_destroy_siege_camp_banner: "&c围攻准备正在进行中，你不能摧毁围攻旗帜或旗帜所附着的方块。"
 msg_err_cannot_alter_blocks_near_siege_banner: '你不能在围攻旗帜附近放置/摧毁方块。'
@@ -410,7 +410,7 @@ msg_conquest_siege_timed_attacker_win: '&bCONQUEST SIEGE at %s > 属于%s的进�
 msg_conquest_siege_timed_defender_win: '&bCONQUEST SIEGE at %s > 属于%s的防守部队击溃了属于%s的进攻部队并取得了%s胜利！'
 msg_revolt_siege_timed_attacker_win: '&bREVOLT SIEGE at %s > 曾占领该城镇的，属于%s的进攻部队击败了起义部队并取得了%s胜利！'
 msg_revolt_siege_timed_defender_win: '&bREVOLT SIEGE at %s > 起义胜利！进攻的起义部队成功地击退%s的进攻部队并取得了%s胜利！'
-msg_crushing: '全胜'
+msg_crushing: '完全'
 msg_decisive: '绝对'
 msg_close: '相对'
 #Abandoning Attacks
@@ -537,7 +537,7 @@ msg_err_abandoning_attack_disabled_in_the_config: "&c在SiegeWar配置文件中�
 msg_err_town_surrender_disabled_in_the_config: "&c在SiegeWar配置文件中，城镇投降已被禁用。"
 msg_err_invading_disabled_in_the_config: "&c在SiegeWar配置文件中，入侵城镇已被禁用。"
 msg_err_action_disable_missing_node: '&c你没有足够的权限进行该操作: %s'
-msg_err_your_nation_is_not_the_attacking_nation_cannot_invade: "你的国家不是攻击方，你不能入侵这个城镇。"
+msg_err_your_nation_is_not_the_attacking_nation_cannot_invade: "你的国家不是进攻方，你不能入侵这个城镇。"
 msg_err_you_arent_able_to_abandon_or_surrender_this_siege: "你无权在这场围攻中放弃或投降。"
 msg_err_cannot_change_capital_because_peaceful: "&c你不能更改国家首都，因为新首都处于和平状态。"
 msg_err_your_town_cannot_be_peaceful_while_a_capital_city: "&c你的城镇不能被设置为和平状态，因为国家首都不能处于状态和平。"
@@ -557,3 +557,5 @@ status_town_occupied_home_nation: "&2母国: &a%s"
 msg_err_cannot_merge_towns_without_same_occupier: '&c被占领的城镇不能被合并，除非这两个城镇具有同样的占领国。'
 sw_command_help_list_peaceful_towns: '列出现存所有和平城镇。'
 sw_peaceful_towns_title: '和平城镇'
+#Added in 3.6.3
+msg_notifications_preference_set: "&b消息通知偏好设置为 %s"
